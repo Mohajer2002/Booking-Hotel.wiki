@@ -17,7 +17,11 @@
  6 - Simple user interface
 
 
-**# Screenshots**
+# Preview
+
+
+
+# Screenshots
 ![Screenshot 2023-10-22 205730](https://github.com/Mohajer2002/Booking-Hotel/assets/108409584/f1ea6cbe-9c13-470b-a72c-012061f04f32)
 
 ![Screenshot 2023-10-22 205751](https://github.com/Mohajer2002/Booking-Hotel/assets/108409584/bd8180a3-95f4-4ec6-b168-6ea12fa08595)

@@ -18,8 +18,11 @@
 
 
 # Preview
+![20231022_213515](https://github.com/Mohajer2002/Booking-Hotel/assets/108409584/46ac5e82-94ff-45c9-a5ad-b3d2dd6c68a6)
 
 
+
+***
 
 # Screenshots
 ![Screenshot 2023-10-22 205730](https://github.com/Mohajer2002/Booking-Hotel/assets/108409584/f1ea6cbe-9c13-470b-a72c-012061f04f32)

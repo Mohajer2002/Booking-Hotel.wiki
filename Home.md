@@ -10,12 +10,12 @@
 
 
 ### Website features:
-1- Showing hotel details based on your information
-2- Showing the location
-3- Add location to bookmark
-4- Login
-5- Bookmark list
-6 - Simple user interface
+ 1. Showing hotel details based on your information
+ 2. Showing the location
+ 3. Add location to bookmark
+ 4. Login
+ 5. Bookmark list
+ 6. Simple user interface
 
 
 # Preview

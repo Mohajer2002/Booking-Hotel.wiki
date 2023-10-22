@@ -1,11 +1,17 @@
 # Hotel reservation website
 
 ### Made with:
+
  1 - HTML5
+ 
  2 - CSS3
+ 
  3 - JavaScript
+ 
  4 - React v18
+ 
  5 - React-Router-Dom
+ 
  6 - React Hooks
 
 ### Website features:
